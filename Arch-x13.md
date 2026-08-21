@@ -29,6 +29,10 @@ class when SMBIOS can't tell). Adding an Arch machine is adding nothing.
   `yay -S --needed - < pkgs-aur.txt` line instead of running it.
 - Package lists: `#` only at line start — an inline comment gets handed to
   pacman as a target.
+- Hyprland plugins come from **hyprpm**, not AUR (no package exists for the
+  hyprexpo fork): it builds from source against the headers Arch's hyprland
+  package ships, which is why `cmake` and `meson` are in `pkgs-desktop.txt`.
+  Rebuild with `hyprpm update` after every hyprland upgrade.
 
 ## X13 hardware notes
 

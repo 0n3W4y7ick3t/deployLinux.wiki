@@ -3,8 +3,8 @@ Day-2 operations live in
 this page just points at what's in there so it doesn't get forgotten:
 
 - the routine emerge cycle and the kernel-upgrade procedure (which is
-  [[Gentoo neverland]]'s `build.sh`, plus the hyprexpo re-emerge the rice
-  wiki nags about);
+  [[Gentoo neverland]]'s `build.sh`, plus the hyprexpo rebuild the rice wiki
+  nags about — re-emerge on the desktop, `hyprpm update` on the laptop);
 - the cleanup/retention table — distfiles a month, binpkgs kept,
   `/var/tmp/portage` transient;
 - an 18-row **symptom → cause table** — check it before diagnosing from
