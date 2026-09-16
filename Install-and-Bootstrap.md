@@ -39,4 +39,5 @@ GPU/chassis mismatch but never fails on it — hardware might be mid-upgrade.
 Packages come from three lists merged with `--noreplace`: the fleet-wide
 `world`, the machine's `profiles/<name>/world-extra`, and the `@hyprland`
 set. Language toolchains are deliberately absent — go/node/python via mise,
-rust via rustup, in the user layer.
+rust via rustup, in the user layer. `llvm-core/clang` is the one that is
+still requested, purely so `clangd` exists for nvim.
